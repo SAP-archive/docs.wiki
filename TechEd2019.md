@@ -1,9 +1,9 @@
 ## Useful links
 
-UPS Bot - Template to fork: 
+UPS Bot - Template to fork:  
 [https://cai.tools.sap/francks/ups-bot](https://cai.tools.sap/francks/ups-bot)
 
-UPS Bot - Backend URL: 
+UPS Bot - Backend URL:  
 [https://sapupschatbot.cfapps.eu10.hana.ondemand.com](https://sapupschatbot.cfapps.eu10.hana.ondemand.com)
 
 Images for package size:  
